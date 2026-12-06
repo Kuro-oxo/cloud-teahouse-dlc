@@ -1,0 +1,293 @@
+{
+  "repo": "Kuro-oxo/cloud-teahouse-dlc",
+  "assets": [
+    {
+      "path": "cg/cg.webp",
+      "source": "cg.png",
+      "format": "webp",
+      "size": 113282,
+      "w": 1216,
+      "h": 832
+    },
+    {
+      "path": "cg/浴室cg.webp",
+      "source": "nsfw/浴室cg.png",
+      "format": "webp",
+      "size": 123802,
+      "w": 1216,
+      "h": 832
+    },
+    {
+      "path": "sprites/ds-bath/肥鱼半身动情.webp",
+      "source": "nsfw/肥鱼半身动情.png",
+      "format": "webp",
+      "size": 159204,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/ds-bath/肥鱼半身嫌弃.webp",
+      "source": "nsfw/肥鱼半身嫌弃.png",
+      "format": "webp",
+      "size": 152724,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/ds-bath/肥鱼半身害羞.webp",
+      "source": "nsfw/肥鱼半身害羞.png",
+      "format": "webp",
+      "size": 153830,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/ds-bath/肥鱼半身惊讶.webp",
+      "source": "nsfw/肥鱼半身惊讶.png",
+      "format": "webp",
+      "size": 166454,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/ds-bath/肥鱼半身生气.webp",
+      "source": "nsfw/肥鱼半身生气.png",
+      "format": "webp",
+      "size": 166650,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/ds-bath/肥鱼半身疑惑.webp",
+      "source": "nsfw/肥鱼半身疑惑.png",
+      "format": "webp",
+      "size": 165672,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/encounters/claude/克洗澡.webp",
+      "source": "克洗澡.png",
+      "format": "webp",
+      "size": 184450,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/claude/裸体/害羞.webp",
+      "source": "半身立绘/claude/裸体/害羞.png",
+      "format": "webp",
+      "size": 157466,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/claude/裸体/平静.webp",
+      "source": "半身立绘/claude/裸体/平静.png",
+      "format": "webp",
+      "size": 165008,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/claude/裸体/惊讶.webp",
+      "source": "半身立绘/claude/裸体/惊讶.png",
+      "format": "webp",
+      "size": 161804,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/claude/裸体/放松.webp",
+      "source": "半身立绘/claude/裸体/放松.png",
+      "format": "webp",
+      "size": 135852,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/claude/裸体/生气.webp",
+      "source": "半身立绘/claude/裸体/生气.png",
+      "format": "webp",
+      "size": 144510,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/claude/裸体/疑惑.webp",
+      "source": "半身立绘/claude/裸体/疑惑.png",
+      "format": "webp",
+      "size": 157164,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/ds/裸体/害羞.webp",
+      "source": "半身立绘/ds/裸体/害羞.png",
+      "format": "webp",
+      "size": 155204,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/ds/裸体/平静.webp",
+      "source": "半身立绘/ds/裸体/平静.png",
+      "format": "webp",
+      "size": 154384,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/ds/裸体/惊讶.webp",
+      "source": "半身立绘/ds/裸体/惊讶.png",
+      "format": "webp",
+      "size": 139524,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/ds/裸体/放松.webp",
+      "source": "半身立绘/ds/裸体/放松.png",
+      "format": "webp",
+      "size": 151796,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/ds/裸体/生气.webp",
+      "source": "半身立绘/ds/裸体/生气.png",
+      "format": "webp",
+      "size": 140944,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/ds/裸体/疑惑.webp",
+      "source": "半身立绘/ds/裸体/疑惑.png",
+      "format": "webp",
+      "size": 152382,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/害羞.webp",
+      "source": "半身立绘/gemini/裸体/害羞.png",
+      "format": "webp",
+      "size": 157094,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/平静.webp",
+      "source": "半身立绘/gemini/裸体/平静.png",
+      "format": "webp",
+      "size": 142528,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/惊讶.webp",
+      "source": "半身立绘/gemini/裸体/惊讶.png",
+      "format": "webp",
+      "size": 154878,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/放松.webp",
+      "source": "半身立绘/gemini/裸体/放松.png",
+      "format": "webp",
+      "size": 161178,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/生气.webp",
+      "source": "半身立绘/gemini/裸体/生气.png",
+      "format": "webp",
+      "size": 158186,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/疑惑.webp",
+      "source": "半身立绘/gemini/裸体/疑惑.png",
+      "format": "webp",
+      "size": 151546,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/害羞.webp",
+      "source": "半身立绘/gpt/裸体/害羞.png",
+      "format": "webp",
+      "size": 161440,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/平静.webp",
+      "source": "半身立绘/gpt/裸体/平静.png",
+      "format": "webp",
+      "size": 164006,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/惊讶.webp",
+      "source": "半身立绘/gpt/裸体/惊讶.png",
+      "format": "webp",
+      "size": 160898,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/放松.webp",
+      "source": "半身立绘/gpt/裸体/放松.png",
+      "format": "webp",
+      "size": 148352,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/生气.webp",
+      "source": "半身立绘/gpt/裸体/生气.png",
+      "format": "webp",
+      "size": 164248,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/疑惑.webp",
+      "source": "半身立绘/gpt/裸体/疑惑.png",
+      "format": "webp",
+      "size": 163410,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/encounters/gemini/基米洗澡.webp",
+      "source": "基米洗澡.png",
+      "format": "webp",
+      "size": 156678,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/encounters/ds/肥鱼淋浴.webp",
+      "source": "肥鱼淋浴.png",
+      "format": "webp",
+      "size": 214230,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/encounters/gpt/龙洗澡.webp",
+      "source": "龙洗澡.png",
+      "format": "webp",
+      "size": 196796,
+      "w": 832,
+      "h": 1216
+    }
+  ]
+}
