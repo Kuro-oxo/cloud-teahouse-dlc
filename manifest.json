@@ -288,6 +288,94 @@
       "size": 196796,
       "w": 832,
       "h": 1216
+    },
+    {
+      "path": "sprites/encounters/gemini/基米小便.webp",
+      "source": "nsfw/gemini/小便.png",
+      "format": "webp",
+      "size": 148592,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/encounters/gemini/基米自慰.webp",
+      "source": "nsfw/gemini/自慰.png",
+      "format": "webp",
+      "size": 169530,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/encounters/gpt/龙自慰.webp",
+      "source": "nsfw/gpt/自慰.png",
+      "format": "webp",
+      "size": 171180,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/忍耐.webp",
+      "source": "nsfw/gemini/忍耐.png",
+      "format": "webp",
+      "size": 184062,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/发情.webp",
+      "source": "nsfw/gemini/发情.png",
+      "format": "webp",
+      "size": 183176,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/高潮.webp",
+      "source": "nsfw/gemini/高潮.png",
+      "format": "webp",
+      "size": 159564,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gemini/裸体/余韵.webp",
+      "source": "nsfw/gemini/余韵.png",
+      "format": "webp",
+      "size": 175834,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/忍耐.webp",
+      "source": "nsfw/gpt/忍耐.png",
+      "format": "webp",
+      "size": 153814,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/发情.webp",
+      "source": "nsfw/gpt/发情.png",
+      "format": "webp",
+      "size": 175982,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/高潮.webp",
+      "source": "nsfw/gpt/高潮.png",
+      "format": "webp",
+      "size": 164638,
+      "w": 832,
+      "h": 1216
+    },
+    {
+      "path": "sprites/半身立绘/gpt/裸体/余韵.webp",
+      "source": "nsfw/gpt/余韵.png",
+      "format": "webp",
+      "size": 155742,
+      "w": 832,
+      "h": 1216
     }
   ]
 }
