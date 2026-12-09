@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "packId": "cloud-teahouse-dlc",
+  "revision": "r0003",
+  "minEngineApi": 1,
+  "description": "增加刷新点",
+  "assets": [
+    {
+      "id": "gm_peeing_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米小便.webp",
+      "size": 148592
+    },
+    {
+      "id": "gm_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米自慰.webp",
+      "size": 169530
+    },
+    {
+      "id": "gpt_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gpt/龙自慰.webp",
+      "size": 171180
+    },
+    {
+      "id": "gm_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/忍耐.webp",
+      "size": 184062
+    },
+    {
+      "id": "gm_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/发情.webp",
+      "size": 183176
+    },
+    {
+      "id": "gm_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/高潮.webp",
+      "size": 159564
+    },
+    {
+      "id": "gm_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/余韵.webp",
+      "size": 175834
+    },
+    {
+      "id": "gpt_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/忍耐.webp",
+      "size": 153814
+    },
+    {
+      "id": "gpt_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/发情.webp",
+      "size": 175982
+    },
+    {
+      "id": "gpt_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/高潮.webp",
+      "size": 164638
+    },
+    {
+      "id": "gpt_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/余韵.webp",
+      "size": 155742
+    }
+  ],
+  "encounters": [
+    {
+      "id": "gm_peeing",
+      "charId": "gemini",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "gm_peeing_sprite",
+      "shortLabel": "马桶 · 小便",
+      "title": "卫浴间马桶前，正在小便",
+      "bubble": "💦 呜…别看！",
+      "x": 11.2,
+      "y": 92.4,
+      "scale": 0.95,
+      "anchor": [50, 99]
+    },
+    {
+      "id": "gm_masturbate",
+      "charId": "gemini",
+      "roomId": "player_room",
+      "costume": "裸体",
+      "spriteAssetId": "gm_masturbate_sprite",
+      "shortLabel": "玩家卧室 · 自慰",
+      "title": "玩家卧室里，正偷偷自慰",
+      "bubble": "💗 唔…被发现了…",
+      "x": 84,
+      "y": 64.2,
+      "scale": 0.93,
+      "anchor": [50, 99]
+    },
+    {
+      "id": "gpt_masturbate",
+      "charId": "gpt",
+      "roomId": "gpt_room",
+      "costume": "裸体",
+      "spriteAssetId": "gpt_masturbate_sprite",
+      "shortLabel": "自己卧室 · 自慰",
+      "title": "防御龙卧室里，正偷偷自慰",
+      "bubble": "💗 别、别突然推门…",
+      "x": 32.4,
+      "y": 45.7,
+      "scale": 0.8,
+      "anchor": [50, 99]
+    }
+  ],
+  "portraits": [
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gm_nude_patience"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gm_nude_aroused"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gm_nude_orgasm"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gm_nude_afterglow"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gpt_nude_patience"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gpt_nude_aroused"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gpt_nude_orgasm"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gpt_nude_afterglow"
+    }
+  ]
+}

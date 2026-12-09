@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "packId": "cloud-teahouse-dlc",
+  "revision": "r0003",
+  "minEngineApi": 1,
+  "packPath": "content/packs/r0003/pack.json",
+  "revisions": [
+    {
+      "revision": "r0003",
+      "label": "r0003 · 增加刷新点",
+      "minEngineApi": 1,
+      "packPath": "content/packs/r0003/pack.json"
+    }
+  ]
+}
