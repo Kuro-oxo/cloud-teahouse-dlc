@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "packId": "cloud-teahouse-dlc",
+  "revision": "v1.0.3",
+  "minEngineApi": 2,
+  "description": "云端茶话会 DLC 热更新 v1.0.3：新增智谱（GLM）浴室淋浴刷点与 8 张裸体半身立绘，累计包含 v1.0.2 全部扩展刷点与限定差分。",
+  "assets": [
+    {
+      "id": "gm_peeing_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米小便.webp",
+      "size": 148592
+    },
+    {
+      "id": "gm_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米自慰.webp",
+      "size": 169530
+    },
+    {
+      "id": "gpt_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gpt/龙自慰.webp",
+      "size": 171180
+    },
+    {
+      "id": "gm_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/忍耐.webp",
+      "size": 184062
+    },
+    {
+      "id": "gm_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/发情.webp",
+      "size": 183176
+    },
+    {
+      "id": "gm_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/高潮.webp",
+      "size": 159564
+    },
+    {
+      "id": "gm_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/余韵.webp",
+      "size": 175834
+    },
+    {
+      "id": "gpt_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/忍耐.webp",
+      "size": 153814
+    },
+    {
+      "id": "gpt_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/发情.webp",
+      "size": 175982
+    },
+    {
+      "id": "gpt_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/高潮.webp",
+      "size": 164638
+    },
+    {
+      "id": "gpt_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/余韵.webp",
+      "size": 155742
+    },
+    {
+      "id": "glm_shower_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/glm/智谱淋浴.webp",
+      "size": 145088
+    },
+    {
+      "id": "glm_nude_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/平静.webp",
+      "size": 129988
+    },
+    {
+      "id": "glm_nude_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/疑惑.webp",
+      "size": 138990
+    },
+    {
+      "id": "glm_nude_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/惊讶.webp",
+      "size": 136772
+    },
+    {
+      "id": "glm_nude_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/害羞.webp",
+      "size": 139102
+    },
+    {
+      "id": "glm_nude_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/委屈.webp",
+      "size": 124858
+    },
+    {
+      "id": "glm_nude_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/生气.webp",
+      "size": 114930
+    },
+    {
+      "id": "glm_nude_speechless",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/无语.webp",
+      "size": 135020
+    },
+    {
+      "id": "glm_nude_happy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/开心.webp",
+      "size": 150052
+    }
+  ],
+  "encounters": [
+    {
+      "id": "gm_peeing",
+      "charId": "gemini",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "gm_peeing_sprite",
+      "shortLabel": "马桶 · 小便",
+      "title": "卫浴间马桶前，正在小便",
+      "bubble": "💦 呜…别看！",
+      "x": 11.2,
+      "y": 92.4,
+      "scale": 0.95,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "gm_masturbate",
+      "charId": "gemini",
+      "roomId": "player_room",
+      "costume": "裸体",
+      "spriteAssetId": "gm_masturbate_sprite",
+      "shortLabel": "玩家卧室 · 自慰",
+      "title": "玩家卧室里，正偷偷自慰",
+      "bubble": "💗 唔…被发现了…",
+      "x": 84,
+      "y": 64.2,
+      "scale": 0.93,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "gpt_masturbate",
+      "charId": "gpt",
+      "roomId": "gpt_room",
+      "costume": "裸体",
+      "spriteAssetId": "gpt_masturbate_sprite",
+      "shortLabel": "自己卧室 · 自慰",
+      "title": "防御龙卧室里，正偷偷自慰",
+      "bubble": "💗 别、别突然推门…",
+      "x": 32.4,
+      "y": 45.7,
+      "scale": 0.8,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "glm_shower",
+      "charId": "glm",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "glm_shower_sprite",
+      "shortLabel": "淋浴 · 智谱沐浴",
+      "title": "卫浴间淋浴区里，湿发沾满水珠正惊慌回头",
+      "bubble": "🚿 呀…别突然推门！",
+      "x": 40.5,
+      "y": 64.5,
+      "scale": 0.78,
+      "anchor": [
+        50,
+        99
+      ]
+    }
+  ],
+  "portraits": [
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gm_nude_patience"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gm_nude_aroused"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gm_nude_orgasm"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gm_nude_afterglow"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gpt_nude_patience"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gpt_nude_aroused"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gpt_nude_orgasm"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gpt_nude_afterglow"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "平静",
+      "assetId": "glm_nude_calm"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "疑惑",
+      "assetId": "glm_nude_confused"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "惊讶",
+      "assetId": "glm_nude_surprised"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "害羞",
+      "assetId": "glm_nude_shy"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "委屈",
+      "assetId": "glm_nude_aggrieved"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "生气",
+      "assetId": "glm_nude_angry"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "无语",
+      "assetId": "glm_nude_speechless"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "开心",
+      "assetId": "glm_nude_happy"
+    }
+  ],
+  "characters": [
+    {
+      "id": "glm",
+      "name": "智谱",
+      "realName": "GLM",
+      "homeRoomId": "glm_room"
+    }
+  ]
+}
