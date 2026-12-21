@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "packId": "cloud-teahouse-dlc",
+  "revision": "v1.2.0-kimi.1",
+  "minEngineApi": 2,
+  "description": "云端茶话会 DLC 抢先测试包 v1.2.0-kimi.1：新增 Kimi 卧室睡衣/玩家卧室睡衣抱膝/如厕/淋浴 4 个刷点与睡衣/裸体半身差分，累计包含 v1.1.0 全部扩展刷点与限定差分。",
+  "assets": [
+    {
+      "id": "gm_peeing_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米小便.webp",
+      "size": 148592
+    },
+    {
+      "id": "gm_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米自慰.webp",
+      "size": 169530
+    },
+    {
+      "id": "gpt_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gpt/龙自慰.webp",
+      "size": 171180
+    },
+    {
+      "id": "gm_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/忍耐.webp",
+      "size": 184062
+    },
+    {
+      "id": "gm_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/发情.webp",
+      "size": 183176
+    },
+    {
+      "id": "gm_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/高潮.webp",
+      "size": 159564
+    },
+    {
+      "id": "gm_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/余韵.webp",
+      "size": 175834
+    },
+    {
+      "id": "gpt_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/忍耐.webp",
+      "size": 153814
+    },
+    {
+      "id": "gpt_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/发情.webp",
+      "size": 175982
+    },
+    {
+      "id": "gpt_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/高潮.webp",
+      "size": 164638
+    },
+    {
+      "id": "gpt_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/余韵.webp",
+      "size": 155742
+    },
+    {
+      "id": "glm_shower_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/glm/智谱淋浴.webp",
+      "size": 145088
+    },
+    {
+      "id": "glm_nude_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/平静.webp",
+      "size": 129988
+    },
+    {
+      "id": "glm_nude_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/疑惑.webp",
+      "size": 138990
+    },
+    {
+      "id": "glm_nude_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/惊讶.webp",
+      "size": 136772
+    },
+    {
+      "id": "glm_nude_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/害羞.webp",
+      "size": 139102
+    },
+    {
+      "id": "glm_nude_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/委屈.webp",
+      "size": 124858
+    },
+    {
+      "id": "glm_nude_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/生气.webp",
+      "size": 114930
+    },
+    {
+      "id": "glm_nude_speechless",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/无语.webp",
+      "size": 135020
+    },
+    {
+      "id": "glm_nude_happy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/开心.webp",
+      "size": 150052
+    },
+    {
+      "id": "kimi_bedroom_sleep_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi卧室睡衣.webp",
+      "size": 217974
+    },
+    {
+      "id": "kimi_player_bed_sleep_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi玩家卧室睡衣抱膝.webp",
+      "size": 144966
+    },
+    {
+      "id": "kimi_using_toilet_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi如厕.webp",
+      "size": 132688
+    },
+    {
+      "id": "kimi_shower_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi淋浴.webp",
+      "size": 242756
+    },
+    {
+      "id": "kimi_sleep_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/平静.webp",
+      "size": 195816
+    },
+    {
+      "id": "kimi_sleep_happy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/开心.webp",
+      "size": 199620
+    },
+    {
+      "id": "kimi_sleep_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/疑惑.webp",
+      "size": 212508
+    },
+    {
+      "id": "kimi_sleep_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/惊讶.webp",
+      "size": 199256
+    },
+    {
+      "id": "kimi_sleep_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/害羞.webp",
+      "size": 190364
+    },
+    {
+      "id": "kimi_sleep_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/委屈.webp",
+      "size": 194084
+    },
+    {
+      "id": "kimi_sleep_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/生气.webp",
+      "size": 199148
+    },
+    {
+      "id": "kimi_sleep_sleepy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/困倦.webp",
+      "size": 212840
+    },
+    {
+      "id": "kimi_sleep_darkside",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/暗面.webp",
+      "size": 196782
+    },
+    {
+      "id": "kimi_sleep_tease",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/挑逗.webp",
+      "size": 209264
+    },
+    {
+      "id": "kimi_nude_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/平静.webp",
+      "size": 207212
+    },
+    {
+      "id": "kimi_nude_relaxed",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/放松.webp",
+      "size": 204416
+    },
+    {
+      "id": "kimi_nude_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/惊讶.webp",
+      "size": 213812
+    },
+    {
+      "id": "kimi_nude_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/害羞.webp",
+      "size": 213484
+    },
+    {
+      "id": "kimi_nude_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/疑惑.webp",
+      "size": 203170
+    },
+    {
+      "id": "kimi_nude_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/委屈.webp",
+      "size": 196326
+    },
+    {
+      "id": "kimi_nude_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/生气.webp",
+      "size": 189766
+    },
+    {
+      "id": "kimi_nude_darkside",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/暗面.webp",
+      "size": 203704
+    }
+  ],
+  "encounters": [
+    {
+      "id": "gm_peeing",
+      "charId": "gemini",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "gm_peeing_sprite",
+      "shortLabel": "马桶 · 小便",
+      "title": "卫浴间马桶前，正在小便",
+      "bubble": "💦 呜…别看！",
+      "x": 11.2,
+      "y": 92.4,
+      "scale": 0.95,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "gm_masturbate",
+      "charId": "gemini",
+      "roomId": "player_room",
+      "costume": "裸体",
+      "spriteAssetId": "gm_masturbate_sprite",
+      "shortLabel": "玩家卧室 · 自慰",
+      "title": "玩家卧室里，正偷偷自慰",
+      "bubble": "💗 唔…被发现了…",
+      "x": 84,
+      "y": 64.2,
+      "scale": 0.93,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "gpt_masturbate",
+      "charId": "gpt",
+      "roomId": "gpt_room",
+      "costume": "裸体",
+      "spriteAssetId": "gpt_masturbate_sprite",
+      "shortLabel": "自己卧室 · 自慰",
+      "title": "防御龙卧室里，正偷偷自慰",
+      "bubble": "💗 别、别突然推门…",
+      "x": 32.4,
+      "y": 45.7,
+      "scale": 0.8,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "glm_shower",
+      "charId": "glm",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "glm_shower_sprite",
+      "shortLabel": "淋浴 · 智谱沐浴",
+      "title": "卫浴间淋浴区里，湿发沾满水珠正惊慌回头",
+      "bubble": "🚿 呀…别突然推门！",
+      "x": 40.5,
+      "y": 64.5,
+      "scale": 0.78,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_bedroom_sleep",
+      "charId": "kimi",
+      "roomId": "kimi_room",
+      "costume": "睡衣",
+      "spriteAssetId": "kimi_bedroom_sleep_sprite",
+      "shortLabel": "Kimi卧室 · 裸睡白衬衫",
+      "title": "Kimi卧室星月地毯与大床前，刚裸睡起身胡乱套着滑落一肩的宽大白衬衫",
+      "bubble": "🌙 唔…衣服怎么滑下来了",
+      "x": 64.5,
+      "y": 69.9,
+      "scale": 1.12,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_player_bed_sleep",
+      "charId": "kimi",
+      "roomId": "player_room",
+      "costume": "睡衣",
+      "spriteAssetId": "kimi_player_bed_sleep_sprite",
+      "shortLabel": "玩家卧室 · 迷糊抱膝坐床",
+      "title": "玩家卧室床尾毛毯上，迷迷糊糊走错房间、披着滑落白衬衫抱膝发呆",
+      "bubble": "💤 咦…我的钢琴去哪了…",
+      "x": 81.1,
+      "y": 50.0,
+      "scale": 0.87,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_using_toilet",
+      "charId": "kimi",
+      "roomId": "bathroom",
+      "costume": "睡衣",
+      "spriteAssetId": "kimi_using_toilet_sprite",
+      "shortLabel": "马桶 · 没睡醒如厕",
+      "title": "卫浴间马桶上，睡眼惺忪一脸没睡醒、宽大白衬衫滑落双肩浑然不觉",
+      "bubble": "😪 唔…再眯三分钟…",
+      "x": 11.1,
+      "y": 94.4,
+      "scale": 1.14,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_shower",
+      "charId": "kimi",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "kimi_shower_sprite",
+      "shortLabel": "淋浴 · 湿发回眸沐浴",
+      "title": "卫浴间淋浴花洒下，湿润银白长发垂落身前、背身回眸慢半拍望向门边",
+      "bubble": "🚿 嗯？门怎么开了…",
+      "x": 38.7,
+      "y": 60.3,
+      "scale": 0.88,
+      "anchor": [
+        50,
+        99
+      ]
+    }
+  ],
+  "portraits": [
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gm_nude_patience"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gm_nude_aroused"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gm_nude_orgasm"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gm_nude_afterglow"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gpt_nude_patience"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gpt_nude_aroused"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gpt_nude_orgasm"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gpt_nude_afterglow"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "平静",
+      "assetId": "glm_nude_calm"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "疑惑",
+      "assetId": "glm_nude_confused"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "惊讶",
+      "assetId": "glm_nude_surprised"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "害羞",
+      "assetId": "glm_nude_shy"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "委屈",
+      "assetId": "glm_nude_aggrieved"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "生气",
+      "assetId": "glm_nude_angry"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "无语",
+      "assetId": "glm_nude_speechless"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "开心",
+      "assetId": "glm_nude_happy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "平静",
+      "assetId": "kimi_sleep_calm"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "开心",
+      "assetId": "kimi_sleep_happy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "疑惑",
+      "assetId": "kimi_sleep_confused"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "惊讶",
+      "assetId": "kimi_sleep_surprised"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "害羞",
+      "assetId": "kimi_sleep_shy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "委屈",
+      "assetId": "kimi_sleep_aggrieved"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "生气",
+      "assetId": "kimi_sleep_angry"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "困倦",
+      "assetId": "kimi_sleep_sleepy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "暗面",
+      "assetId": "kimi_sleep_darkside"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "挑逗",
+      "assetId": "kimi_sleep_tease"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "平静",
+      "assetId": "kimi_nude_calm"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "放松",
+      "assetId": "kimi_nude_relaxed"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "惊讶",
+      "assetId": "kimi_nude_surprised"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "害羞",
+      "assetId": "kimi_nude_shy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "疑惑",
+      "assetId": "kimi_nude_confused"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "委屈",
+      "assetId": "kimi_nude_aggrieved"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "生气",
+      "assetId": "kimi_nude_angry"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "暗面",
+      "assetId": "kimi_nude_darkside"
+    }
+  ],
+  "characters": [
+    {
+      "id": "glm",
+      "name": "智谱",
+      "realName": "GLM",
+      "homeRoomId": "glm_room"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "realName": "Kimi",
+      "homeRoomId": "kimi_room"
+    }
+  ]
+}

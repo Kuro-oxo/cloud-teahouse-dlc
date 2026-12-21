@@ -376,6 +376,130 @@
       "size": 155742,
       "w": 832,
       "h": 1216
+    },
+    {
+      "path": "sprites/encounters/glm/智谱淋浴.webp",
+      "size": 145088
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/平静.webp",
+      "size": 129988
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/疑惑.webp",
+      "size": 138990
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/惊讶.webp",
+      "size": 136772
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/害羞.webp",
+      "size": 139102
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/委屈.webp",
+      "size": 124858
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/生气.webp",
+      "size": 114930
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/无语.webp",
+      "size": 135020
+    },
+    {
+      "path": "sprites/半身立绘/glm/裸体/开心.webp",
+      "size": 150052
+    },
+    {
+      "path": "sprites/encounters/kimi/kimi卧室睡衣.webp",
+      "size": 217974
+    },
+    {
+      "path": "sprites/encounters/kimi/kimi玩家卧室睡衣抱膝.webp",
+      "size": 144966
+    },
+    {
+      "path": "sprites/encounters/kimi/kimi如厕.webp",
+      "size": 132688
+    },
+    {
+      "path": "sprites/encounters/kimi/kimi淋浴.webp",
+      "size": 242756
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/平静.webp",
+      "size": 195816
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/开心.webp",
+      "size": 199620
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/疑惑.webp",
+      "size": 212508
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/惊讶.webp",
+      "size": 199256
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/害羞.webp",
+      "size": 190364
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/委屈.webp",
+      "size": 194084
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/生气.webp",
+      "size": 199148
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/困倦.webp",
+      "size": 212840
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/暗面.webp",
+      "size": 196782
+    },
+    {
+      "path": "sprites/半身立绘/kimi/睡衣/挑逗.webp",
+      "size": 209264
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/平静.webp",
+      "size": 207212
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/放松.webp",
+      "size": 204416
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/惊讶.webp",
+      "size": 213812
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/害羞.webp",
+      "size": 213484
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/疑惑.webp",
+      "size": 203170
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/委屈.webp",
+      "size": 196326
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/生气.webp",
+      "size": 189766
+    },
+    {
+      "path": "sprites/半身立绘/kimi/裸体/暗面.webp",
+      "size": 203704
     }
   ]
 }
