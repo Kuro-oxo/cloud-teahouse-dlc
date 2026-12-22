@@ -1,10 +1,16 @@
 {
   "schemaVersion": 1,
   "packId": "cloud-teahouse-dlc",
-  "revision": "v1.2.0-kimi.1",
+  "revision": "v1.2.0-kimi.2",
   "minEngineApi": 2,
-  "packPath": "content/packs/v1.2.0-kimi.1/pack.json",
+  "packPath": "content/packs/v1.2.0-kimi.2/pack.json",
   "revisions": [
+    {
+      "revision": "v1.2.0-kimi.2",
+      "label": "v1.2.0-kimi.2 · Kimi 抢先测试版（补全四位 AI 娘卧室自慰刷点与演出）",
+      "minEngineApi": 2,
+      "packPath": "content/packs/v1.2.0-kimi.2/pack.json"
+    },
     {
       "revision": "v1.2.0-kimi.1",
       "label": "v1.2.0-kimi.1 · Kimi 抢先测试版（卧室睡衣/浴室刷点与限定差分）",

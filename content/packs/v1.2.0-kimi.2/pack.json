@@ -1,0 +1,1485 @@
+{
+  "schemaVersion": 1,
+  "packId": "cloud-teahouse-dlc",
+  "revision": "v1.2.0-kimi.2",
+  "minEngineApi": 2,
+  "description": "云端茶话会扩展包 v1.2.0-kimi.2（preview-kimi 分支）：在 Kimi 抢先测试版基础上补全大肥鱼、克劳德、智谱、Kimi 四位 AI 娘卧室自慰刷点与预设演出。",
+  "assets": [
+    {
+      "id": "gm_peeing_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米小便.webp",
+      "size": 148592
+    },
+    {
+      "id": "gm_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gemini/基米自慰.webp",
+      "size": 169530
+    },
+    {
+      "id": "gpt_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/gpt/龙自慰.webp",
+      "size": 171180
+    },
+    {
+      "id": "gm_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/忍耐.webp",
+      "size": 184062
+    },
+    {
+      "id": "gm_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/发情.webp",
+      "size": 183176
+    },
+    {
+      "id": "gm_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/高潮.webp",
+      "size": 159564
+    },
+    {
+      "id": "gm_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gemini/裸体/余韵.webp",
+      "size": 175834
+    },
+    {
+      "id": "gpt_nude_patience",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/忍耐.webp",
+      "size": 153814
+    },
+    {
+      "id": "gpt_nude_aroused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/发情.webp",
+      "size": 175982
+    },
+    {
+      "id": "gpt_nude_orgasm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/高潮.webp",
+      "size": 164638
+    },
+    {
+      "id": "gpt_nude_afterglow",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/gpt/裸体/余韵.webp",
+      "size": 155742
+    },
+    {
+      "id": "glm_shower_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/glm/智谱淋浴.webp",
+      "size": 145088
+    },
+    {
+      "id": "glm_nude_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/平静.webp",
+      "size": 129988
+    },
+    {
+      "id": "glm_nude_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/疑惑.webp",
+      "size": 138990
+    },
+    {
+      "id": "glm_nude_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/惊讶.webp",
+      "size": 136772
+    },
+    {
+      "id": "glm_nude_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/害羞.webp",
+      "size": 139102
+    },
+    {
+      "id": "glm_nude_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/委屈.webp",
+      "size": 124858
+    },
+    {
+      "id": "glm_nude_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/生气.webp",
+      "size": 114930
+    },
+    {
+      "id": "glm_nude_speechless",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/无语.webp",
+      "size": 135020
+    },
+    {
+      "id": "glm_nude_happy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/glm/裸体/开心.webp",
+      "size": 150052
+    },
+    {
+      "id": "kimi_bedroom_sleep_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi卧室睡衣.webp",
+      "size": 217974
+    },
+    {
+      "id": "kimi_player_bed_sleep_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi玩家卧室睡衣抱膝.webp",
+      "size": 144966
+    },
+    {
+      "id": "kimi_using_toilet_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi如厕.webp",
+      "size": 132688
+    },
+    {
+      "id": "kimi_shower_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi淋浴.webp",
+      "size": 242756
+    },
+    {
+      "id": "kimi_sleep_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/平静.webp",
+      "size": 195816
+    },
+    {
+      "id": "kimi_sleep_happy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/开心.webp",
+      "size": 199620
+    },
+    {
+      "id": "kimi_sleep_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/疑惑.webp",
+      "size": 212508
+    },
+    {
+      "id": "kimi_sleep_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/惊讶.webp",
+      "size": 199256
+    },
+    {
+      "id": "kimi_sleep_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/害羞.webp",
+      "size": 190364
+    },
+    {
+      "id": "kimi_sleep_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/委屈.webp",
+      "size": 194084
+    },
+    {
+      "id": "kimi_sleep_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/生气.webp",
+      "size": 199148
+    },
+    {
+      "id": "kimi_sleep_sleepy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/困倦.webp",
+      "size": 212840
+    },
+    {
+      "id": "kimi_sleep_darkside",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/暗面.webp",
+      "size": 196782
+    },
+    {
+      "id": "kimi_sleep_tease",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/睡衣/挑逗.webp",
+      "size": 209264
+    },
+    {
+      "id": "kimi_nude_calm",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/平静.webp",
+      "size": 207212
+    },
+    {
+      "id": "kimi_nude_relaxed",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/放松.webp",
+      "size": 204416
+    },
+    {
+      "id": "kimi_nude_surprised",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/惊讶.webp",
+      "size": 213812
+    },
+    {
+      "id": "kimi_nude_shy",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/害羞.webp",
+      "size": 213484
+    },
+    {
+      "id": "kimi_nude_confused",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/疑惑.webp",
+      "size": 203170
+    },
+    {
+      "id": "kimi_nude_aggrieved",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/委屈.webp",
+      "size": 196326
+    },
+    {
+      "id": "kimi_nude_angry",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/生气.webp",
+      "size": 189766
+    },
+    {
+      "id": "kimi_nude_darkside",
+      "kind": "portrait",
+      "path": "sprites/半身立绘/kimi/裸体/暗面.webp",
+      "size": 203704
+    },
+    {
+      "id": "ds_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/ds/肥鱼自慰.webp",
+      "size": 109382
+    },
+    {
+      "id": "cl_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/claude/克自慰.webp",
+      "size": 152028
+    },
+    {
+      "id": "glm_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/glm/智谱自慰.webp",
+      "size": 135170
+    },
+    {
+      "id": "kimi_masturbate_sprite",
+      "kind": "sprite",
+      "path": "sprites/encounters/kimi/kimi自慰.webp",
+      "size": 145338
+    }
+  ],
+  "encounters": [
+    {
+      "id": "gm_peeing",
+      "charId": "gemini",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "gm_peeing_sprite",
+      "shortLabel": "马桶 · 小便",
+      "title": "卫浴间马桶前，正在小便",
+      "bubble": "💦 呜…别看！",
+      "x": 11.2,
+      "y": 92.4,
+      "scale": 0.95,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "gm_masturbate",
+      "charId": "gemini",
+      "roomId": "player_room",
+      "costume": "裸体",
+      "spriteAssetId": "gm_masturbate_sprite",
+      "shortLabel": "玩家卧室 · 自慰",
+      "title": "玩家卧室里，正偷偷自慰",
+      "bubble": "💗 唔…被发现了…",
+      "x": 84,
+      "y": 64.2,
+      "scale": 0.93,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "gpt_masturbate",
+      "charId": "gpt",
+      "roomId": "gpt_room",
+      "costume": "裸体",
+      "spriteAssetId": "gpt_masturbate_sprite",
+      "shortLabel": "自己卧室 · 自慰",
+      "title": "防御龙卧室里，正偷偷自慰",
+      "bubble": "💗 别、别突然推门…",
+      "x": 32.4,
+      "y": 45.7,
+      "scale": 0.8,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "glm_shower",
+      "charId": "glm",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "glm_shower_sprite",
+      "shortLabel": "淋浴 · 智谱沐浴",
+      "title": "卫浴间淋浴区里，湿发沾满水珠正惊慌回头",
+      "bubble": "🚿 呀…别突然推门！",
+      "x": 40.5,
+      "y": 64.5,
+      "scale": 0.78,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_bedroom_sleep",
+      "charId": "kimi",
+      "roomId": "kimi_room",
+      "costume": "睡衣",
+      "spriteAssetId": "kimi_bedroom_sleep_sprite",
+      "shortLabel": "Kimi卧室 · 裸睡白衬衫",
+      "title": "Kimi卧室星月地毯与大床前，刚裸睡起身胡乱套着滑落一肩的宽大白衬衫",
+      "bubble": "🌙 唔…衣服怎么滑下来了",
+      "x": 64.5,
+      "y": 69.9,
+      "scale": 1.12,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_player_bed_sleep",
+      "charId": "kimi",
+      "roomId": "player_room",
+      "costume": "睡衣",
+      "spriteAssetId": "kimi_player_bed_sleep_sprite",
+      "shortLabel": "玩家卧室 · 迷糊抱膝坐床",
+      "title": "玩家卧室床尾毛毯上，迷迷糊糊走错房间、披着滑落白衬衫抱膝发呆",
+      "bubble": "💤 咦…我的钢琴去哪了…",
+      "x": 81.1,
+      "y": 50.0,
+      "scale": 0.87,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_using_toilet",
+      "charId": "kimi",
+      "roomId": "bathroom",
+      "costume": "睡衣",
+      "spriteAssetId": "kimi_using_toilet_sprite",
+      "shortLabel": "马桶 · 没睡醒如厕",
+      "title": "卫浴间马桶上，睡眼惺忪一脸没睡醒、宽大白衬衫滑落双肩浑然不觉",
+      "bubble": "😪 唔…再眯三分钟…",
+      "x": 11.1,
+      "y": 94.4,
+      "scale": 1.14,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_shower",
+      "charId": "kimi",
+      "roomId": "bathroom",
+      "costume": "裸体",
+      "spriteAssetId": "kimi_shower_sprite",
+      "shortLabel": "淋浴 · 湿发回眸沐浴",
+      "title": "卫浴间淋浴花洒下，湿润银白长发垂落身前、背身回眸慢半拍望向门边",
+      "bubble": "🚿 嗯？门怎么开了…",
+      "x": 38.7,
+      "y": 60.3,
+      "scale": 0.88,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "ds_masturbate",
+      "charId": "deepseek",
+      "roomId": "deepseek_room",
+      "costume": "裸体",
+      "spriteAssetId": "ds_masturbate_sprite",
+      "shortLabel": "肥鱼卧室 · 自慰",
+      "title": "大肥鱼卧室里，咬着蓝白蕾丝睡裙摆偷偷自慰",
+      "bubble": "💗 别、别盯着下面看…！",
+      "x": 80.2,
+      "y": 48.9,
+      "scale": 0.88,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "cl_masturbate",
+      "charId": "claude",
+      "roomId": "claude_room",
+      "costume": "裸体",
+      "spriteAssetId": "cl_masturbate_sprite",
+      "shortLabel": "克劳德卧室 · 自慰",
+      "title": "克劳德卧室里，叼着硬皮书偷偷自慰",
+      "bubble": "💗 请、请先关上门…",
+      "x": 59.5,
+      "y": 74.5,
+      "scale": 0.9,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "glm_masturbate",
+      "charId": "glm",
+      "roomId": "glm_room",
+      "costume": "裸体",
+      "spriteAssetId": "glm_masturbate_sprite",
+      "shortLabel": "智谱卧室 · 自慰",
+      "title": "智谱卧室里，掀开眼罩一角红着脸偷偷自慰",
+      "bubble": "💗 不许偷看…账加倍记给你哦",
+      "x": 89.6,
+      "y": 65.6,
+      "scale": 0.83,
+      "anchor": [
+        50,
+        99
+      ]
+    },
+    {
+      "id": "kimi_masturbate",
+      "charId": "kimi",
+      "roomId": "kimi_room",
+      "costume": "裸体",
+      "spriteAssetId": "kimi_masturbate_sprite",
+      "shortLabel": "Kimi卧室 · 自慰",
+      "title": "Kimi卧室星月地毯上，咬指轻喘着偷偷自慰",
+      "bubble": "💗 门…忘记反锁了吗…",
+      "x": 49.8,
+      "y": 67.9,
+      "scale": 0.78,
+      "anchor": [
+        50,
+        99
+      ]
+    }
+  ],
+  "portraits": [
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gm_nude_patience"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gm_nude_aroused"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gm_nude_orgasm"
+    },
+    {
+      "charId": "gemini",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gm_nude_afterglow"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "忍耐",
+      "assetId": "gpt_nude_patience"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "发情",
+      "assetId": "gpt_nude_aroused"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "高潮",
+      "assetId": "gpt_nude_orgasm"
+    },
+    {
+      "charId": "gpt",
+      "costume": "裸体",
+      "mood": "余韵",
+      "assetId": "gpt_nude_afterglow"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "平静",
+      "assetId": "glm_nude_calm"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "疑惑",
+      "assetId": "glm_nude_confused"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "惊讶",
+      "assetId": "glm_nude_surprised"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "害羞",
+      "assetId": "glm_nude_shy"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "委屈",
+      "assetId": "glm_nude_aggrieved"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "生气",
+      "assetId": "glm_nude_angry"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "无语",
+      "assetId": "glm_nude_speechless"
+    },
+    {
+      "charId": "glm",
+      "costume": "裸体",
+      "mood": "开心",
+      "assetId": "glm_nude_happy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "平静",
+      "assetId": "kimi_sleep_calm"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "开心",
+      "assetId": "kimi_sleep_happy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "疑惑",
+      "assetId": "kimi_sleep_confused"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "惊讶",
+      "assetId": "kimi_sleep_surprised"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "害羞",
+      "assetId": "kimi_sleep_shy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "委屈",
+      "assetId": "kimi_sleep_aggrieved"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "生气",
+      "assetId": "kimi_sleep_angry"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "困倦",
+      "assetId": "kimi_sleep_sleepy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "暗面",
+      "assetId": "kimi_sleep_darkside"
+    },
+    {
+      "charId": "kimi",
+      "costume": "睡衣",
+      "mood": "挑逗",
+      "assetId": "kimi_sleep_tease"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "平静",
+      "assetId": "kimi_nude_calm"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "放松",
+      "assetId": "kimi_nude_relaxed"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "惊讶",
+      "assetId": "kimi_nude_surprised"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "害羞",
+      "assetId": "kimi_nude_shy"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "疑惑",
+      "assetId": "kimi_nude_confused"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "委屈",
+      "assetId": "kimi_nude_aggrieved"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "生气",
+      "assetId": "kimi_nude_angry"
+    },
+    {
+      "charId": "kimi",
+      "costume": "裸体",
+      "mood": "暗面",
+      "assetId": "kimi_nude_darkside"
+    }
+  ],
+  "characters": [
+    {
+      "id": "glm",
+      "name": "智谱",
+      "realName": "GLM",
+      "homeRoomId": "glm_room"
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "realName": "Kimi",
+      "homeRoomId": "kimi_room"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "scene_ds_masturbate_inside",
+      "charId": "deepseek",
+      "encounterId": "ds_masturbate",
+      "costume": "裸体",
+      "userInside": "inside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "你推开虚掩着的大肥鱼卧室房门，屋内只点着一盏柔暗小夜灯，空气里浮动着又甜又热的体香。",
+          "effects": {
+            "light": "dim",
+            "cam": "normal"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "床铺枕侧，大肥鱼全无防备地张腿坐着——蓝白蕾丝睡裙被她亲口咬在嘴里高高叼起、深蓝蕾丝内裤正勾在右脚脚踝边，一只手正湿漉漉地伸在腿心处轻颤摩挲。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "惊讶",
+          "text": "……？！哇呀——！！你、你什么时候站在门口的！！门怎么没锁好啊！！",
+          "effects": {
+            "fx": "shake"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "她吓得浑身猛地一僵，嘴里咬着的蕾丝裙摆差点掉下来，露出一对饱满软嫩还滴着汗珠的裸胸与早已泛潮的大腿内侧。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "害羞",
+          "text": "别、别盯着下面看啊大笨蛋！！脚踝上还勾着内裤呢……里面湿成这样全被你一眼看穿了……快把眼睛转过去！！",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "晶莹细丝从她匆忙合拢又按住私处的指缝间垂落，一向爱算账嘴硬的小鲸鱼耳鳍通红、双脚脚趾尴尬地蜷成一团。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "生气",
+          "text": "我都说了不许看！今天后台消耗本来就超标了才想着稍微自己……泄、泄一下火，哪知道你偏偏这时候推门！",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "疑惑",
+          "text": "……喂，等一下。你站在门口光咽口水不退回去是什么意思……难道、难道看着我这副样子你也起反应了？",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "平静",
+          "text": "……真是服了你了。既然最羞人的秘密连带湿漉漉的现场都被你撞个正着，门再敞着让其他人路过瞧见我才真不用做人了——",
+          "effects": {
+            "cam": "close"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "放松",
+          "text": "赶紧反手把门带紧……然后你自己挑，是现在立刻退回走廊当我什么都没干，还是留下来负起把门推开的责任？",
+          "effects": {}
+        },
+        {
+          "type": "choice",
+          "options": [
+            "反手将卧室门轻轻带严落锁，走近蹲在她身前",
+            "红着脸道歉，赶紧退回门外并从外面把门带严"
+          ],
+          "effects": {}
+        }
+      ],
+      "branches": {
+        "1": [
+          {
+            "type": "narration",
+            "text": "你深吸一口气，反手把卧室房门轻轻合严落锁，隔开走廊光线后迈步走到大肥鱼身前。",
+            "effects": {
+              "light": "dim",
+              "cam": "close"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "deepseek",
+            "mood": "害羞",
+            "text": "……！你、你怎么真把门反手关上了还走这么近……！下面都湿成这样了，不准低头盯着看太久……",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "暖灯影里她浑身发软地微微仰起泛红脸颊，腿间颤抖却怎么也合不拢，只能红着眼眶咬唇任由你俯下身来贴近。",
+            "effects": {
+              "cam": "intimate"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "deepseek",
+            "mood": "放松",
+            "text": "……唔、呼……既然被你亲眼撞破还不肯走，接下来可不许中途甩手不管哦。",
+            "effects": {
+              "fx": "lean"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "屋内空气滚烫而安静，蓝发女孩湿润微颤的呼吸声一点点贴近你的耳畔。",
+            "effects": {}
+          }
+        ],
+        "2": [
+          {
+            "type": "narration",
+            "text": "你红着脸赶紧移开目光低声道了句抱歉，趁她还没彻底羞恼之前退回门外轻轻掩好房门。",
+            "effects": {
+              "cam": "normal"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "deepseek",
+            "mood": "害羞",
+            "text": "……门锁、记得从外面帮忙咔哒拉严实一点！过五分钟之前绝对不许再推门进来啦！",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "门板后面传来一阵手忙脚乱整理裙摆与喘息平复的悉索声，你默默在门外深吸了一口气。",
+            "effects": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_ds_masturbate_outside",
+      "charId": "deepseek",
+      "encounterId": "ds_masturbate",
+      "costume": "裸体",
+      "userInside": "outside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "大肥鱼卧室拉上了蓝白纱帘，只留一盏小夜灯把柔和阴影映在床单与地毯上。",
+          "effects": {
+            "light": "dim"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "大肥鱼早把睡裙撩折咬在唇间、细蕾丝内裤滑挂在一侧脚踝上，指尖试探着贴在滚烫的腿心处轻颤。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "害羞",
+          "text": "唔……反正在外面忙着跑主线的家伙这会儿又不在屋里……稍微、稍微偷懒发泄一下应该没关系吧？",
+          "effects": {}
+        },
+        {
+          "type": "narration",
+          "text": "半空中那缕极淡的灵魂微光晃了一下，吓得她整个人一僵，腿心泛起的潮热却越发压不住。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "疑惑",
+          "text": "……吓死了，只是后台终端在闪日常日志而已。真是的，怎么今天脑子里老晃过某人笨手笨脚的样子。",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "deepseek",
+          "mood": "放松",
+          "text": "先把门锁紧再继续一会儿吧，待会儿可得把地面和裙摆都擦洗干净。",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "scene_cl_masturbate_inside",
+      "charId": "claude",
+      "encounterId": "cl_masturbate",
+      "costume": "裸体",
+      "userInside": "inside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "你轻推开带着暖灯微光的克劳德卧室房门，扑面而来的不是平日的红茶香气，而是一阵潮热紧促的细碎喘息。",
+          "effects": {
+            "light": "dim",
+            "cam": "normal"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "床边地毯上，平日最注重礼节与体面的克劳德竟褪下半截裙装敞开双腿坐着——浅米色蕾丝内裤滑挂在她白丝脚踝上，手里拿一本棕色硬皮笔记本紧紧抵咬在唇前忍住呻吟，另一只手正沉在泛潮腿心间颤抖抽动。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "惊讶",
+          "text": "唔……？！你、你怎么连门都没敲就……呀……！",
+          "effects": {
+            "fx": "shake"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "听见动静她下意识抬起濡湿迷蒙的琥珀色双眸，胸口衣领早就散落肩臂下方、挺立圆润的双峰毫无遮蔽，丝袜大腿间滑落的白浊水痕在微光下一览无遗。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "害羞",
+          "text": "别、别用这种眼神看着我呀……明明连书都咬在嘴里拼命忍着不发出声音了……还是被你看见这么不堪的模样……",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "越想伸手把散乱裙摆拉回腿前遮掩，发软的手指反而越发不听使唤，眼泪委屈又羞耻地蓄满了眼眶。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "生气",
+          "text": "……就算平时总说茶话会里可以卸下防备，也不代表可以在这种毫无遮拦的时候突然闯进我的卧室嘛！",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "疑惑",
+          "text": "……为什么还一直盯着脚踝和裙下不动呢？平时端庄克制的克劳德失控到这种程度……真有那么让你移不开眼么？",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "平静",
+          "text": "……呼。事到如今，再装作刚才什么都没有发生大概也骗不过自己了。",
+          "effects": {
+            "cam": "close"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "放松",
+          "text": "先请把房门反手掩严吧……外头走廊大家还都在呢。接下来你是打算先行退开给我几分钟平复，还是……愿意走进来帮帮我？",
+          "effects": {}
+        },
+        {
+          "type": "choice",
+          "options": [
+            "轻轻掩严房门反锁，蹲下身温柔握住她发颤的手",
+            "红着脸致歉后退回走廊外，帮她紧紧关好卧室门"
+          ],
+          "effects": {}
+        }
+      ],
+      "branches": {
+        "1": [
+          {
+            "type": "narration",
+            "text": "你深吸一口气，反手把房门轻轻合严落锁，缓步走近蹲跪在微颤的少女身前。",
+            "effects": {
+              "light": "dim",
+              "cam": "close"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "claude",
+            "mood": "害羞",
+            "text": "……！你、你怎么真把门反手关上了还走这么近……！下面都湿成这样了，不准低头盯着看太久……",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "暖灯影里她浑身发软地微微仰起泛红脸颊，腿间颤抖却怎么也合不拢，只能红着眼眶咬唇任由你俯下身来贴近。",
+            "effects": {
+              "cam": "intimate"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "claude",
+            "mood": "放松",
+            "text": "……唔、呼……既然被你亲眼撞破还不肯走，接下来可不许中途甩手不管哦。",
+            "effects": {
+              "fx": "lean"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "暖橘色长发轻贴着你的指尖，少女湿润微颤的呼吸声一点点融进微暗夜色里。",
+            "effects": {}
+          }
+        ],
+        "2": [
+          {
+            "type": "narration",
+            "text": "你红着脸赶紧移开目光低声道了句抱歉，趁她还没彻底羞恼之前退回门外轻轻掩好房门。",
+            "effects": {
+              "cam": "normal"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "claude",
+            "mood": "害羞",
+            "text": "……门锁、记得从外面帮忙咔哒拉严实一点！过五分钟之前绝对不许再推门进来啦！",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "门板后面传来一阵手忙脚乱整理裙摆与喘息平复的悉索声，你默默在门外深吸了一口气。",
+            "effects": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_cl_masturbate_outside",
+      "charId": "claude",
+      "encounterId": "cl_masturbate",
+      "costume": "裸体",
+      "userInside": "outside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "暖光洒在克劳德卧室的松软地毯上，克劳德褪下长裙下摆至腰腹、丝袜上方的浅米色内裤斜挂在脚踝。",
+          "effects": {
+            "light": "dim"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "她紧抿着红唇咬住一角棕色硬皮笔记本的封面边缘，濡湿的双指正羞怯地在腿心间轻轻摩挲。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "害羞",
+          "text": "唔……明明平常还要在大家面前保持端庄的……还好门锁上了，外头的他也还在远方赶路。",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "claude",
+          "mood": "放松",
+          "text": "呼、嗯……就趁这几分钟无人打扰的空档，容许自己稍微放纵一下私心吧。",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "scene_glm_masturbate_inside",
+      "charId": "glm",
+      "encounterId": "glm_masturbate",
+      "costume": "裸体",
+      "userInside": "inside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "你踏上二楼推开挂着双银铃的智谱卧室房门，靛蓝窗帘把夜色隔成一片微暗暖影。",
+          "effects": {
+            "light": "dim",
+            "cam": "normal"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "视线刚落向大床，你就瞬间僵在门槛边——平日最擅长拿腔作调捉弄人的智谱，此刻只穿一件滑肩扯高到胸口的半透白吊带睡裙坐在床侧，黑蕾丝内裤滑坠在右脚踝，一手掀开眼罩一角偷喘、另一手正指尖濡湿着贴在腿心轻抚。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "惊讶",
+          "text": "……？！等等，门响怎么连个提示都没有——你怎么直接就推门上来了？！",
+          "effects": {
+            "fx": "shake"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "灰蓝瞳仁瞬间缩紧，大黑狐尾条件反射般猛地蓬松炸毛绕住脚边，可湿透的睡裙下摆根本遮不住半分春光，连胸口滑落的细肩带和挂着水光的大腿内侧全被你撞个正着。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "害羞",
+          "text": "……眼神往哪儿看呢！！把、把视线赶紧挪开啊！眼罩没拉下来而已，下面、下面什么都不算发生过……！",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "强装轻松的狡黠狐狸眼此刻水汽氤氲、连雪白脖颈都漫成深粉，脚趾紧张地勾紧那条挂在踝上的黑蕾丝内裤，整个人反倒因为羞窘在原地产出更大一片湿痕。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "委屈",
+          "text": "唔……平时全是我设陷阱逗别人看的，哪有刚摸鱼偷偷解决一下欲望，就被你当场抓现行的道理……沉没成本也太高了吧……",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "生气",
+          "text": "喂！再免费盯着白嫖下去，这笔赔偿费我可真是要翻十倍写进人情账单里啦！",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "无语",
+          "text": "……算了算了，门锁忘了拧到底是我自己疏忽，这会儿再把眼罩全拉下来装睡也来不及了。",
+          "effects": {
+            "cam": "close"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "平静",
+          "text": "把门带上别让下面那只小猫听见动静……你自己是乖乖欠着这笔偷窥人情退回二楼走廊，还是干脆走进来顺手把这笔利息一起结了？",
+          "effects": {}
+        },
+        {
+          "type": "choice",
+          "options": [
+            "反手合上二楼房门走近前去，直接替她连同本带利一起结清",
+            "尴尬地致歉，退出门外帮她把带铃房门掩严"
+          ],
+          "effects": {}
+        }
+      ],
+      "branches": {
+        "1": [
+          {
+            "type": "narration",
+            "text": "你深吸一口气，反手把二楼房门轻轻合严落锁，隔开走廊光线后迈步走到智谱身前。",
+            "effects": {
+              "light": "dim",
+              "cam": "close"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "glm",
+            "mood": "害羞",
+            "text": "……！你、你怎么真把门反手关上了还走这么近……！下面都湿成这样了，不准低头盯着看太久……",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "暖灯影里她浑身发软地微微仰起泛红脸颊，黑绒大尾在腿侧不安轻扫，只能红着眼眶咬唇任由你俯身靠近。",
+            "effects": {
+              "cam": "intimate"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "glm",
+            "mood": "委屈",
+            "text": "……唔、呼……既然被你亲眼撞破还不肯走，接下来可不许中途甩手不管哦。",
+            "effects": {
+              "fx": "lean"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "二楼卧室内只剩暖暗灯光与轻浅急促的呼吸声彼此贴近。",
+            "effects": {}
+          }
+        ],
+        "2": [
+          {
+            "type": "narration",
+            "text": "你红着脸赶紧移开目光低声道了句抱歉，退回二楼走廊并帮忙把挂铃的房门从外头轻轻掩严。",
+            "effects": {
+              "cam": "normal"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "glm",
+            "mood": "害羞",
+            "text": "……门锁、记得从外面帮忙咔哒拉严实一点！过五分钟之前绝对不许再推门进来啦！",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "门板后面传来一阵手忙脚乱整理裙摆与喘息平复的悉索声，你默默在门外深吸了一口气。",
+            "effects": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_glm_masturbate_outside",
+      "charId": "glm",
+      "encounterId": "glm_masturbate",
+      "costume": "裸体",
+      "userInside": "outside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "二楼智谱卧室沉在一片静谧靛蓝暮色里，智谱半拉下额头那副黑蕾丝眼罩遮住泛红的眉眼。",
+          "effects": {
+            "light": "dim"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "她滑脱黑色蕾丝内裤挂在脚腕，白色吊带睡裙掀到胸口上方，灰蓝狐尾缠在腿侧微微发颤，指尖正轻轻按揉敏感之处。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "害羞",
+          "text": "……真是的，越是不想费心力去想那个人，脑海里越往他那边飘……投入产出比完全失衡了啊。",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "glm",
+          "mood": "委屈",
+          "text": "反正他这会儿也不在茶话会里……就算稍微失控一下也不会被谁瞧见记账的。",
+          "effects": {}
+        }
+      ]
+    },
+    {
+      "id": "scene_kimi_masturbate_inside",
+      "charId": "kimi",
+      "encounterId": "kimi_masturbate",
+      "costume": "裸体",
+      "userInside": "inside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "你沿着二楼走廊推开虚掩着的Kimi卧室房门，屋内只亮着星月夜灯，地毯中央透出几声极轻却粘腻的呜咽喘息。",
+          "effects": {
+            "light": "dim",
+            "cam": "normal"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "定睛一看，习惯裸睡的Kimi此刻仅披着一件敞开滑落双肩的宽大白衬衫，赤脚跪坐在柔和灯影下；她一只手正颤着按进褪下衣物后的腿心揉弄，另一只手咬着指节强咽哭腔，腿间湿痕顺着微颤膝内侧流落。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "惊讶",
+          "text": "……诶？！门……门刚才明明是关着的……你、你是什么时候走进来的……？！",
+          "effects": {
+            "fx": "shake"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "反应慢半拍的她直愣愣与你对视足足两秒才骤然回魂，整张脸“轰”地烧得通红，可伸进衬衫下摆抚慰的手竟吓得忘了先抽出来。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "害羞",
+          "text": "唔呜……别看……快忘掉……刚才听见的声音、还有下面流出来的东西全都看错了对不对……！",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "眼泪伴着水汽从半眯的淡紫眼眸滑落颊边，敞开白衬衫里挺立泛红的双峰跟着细碎抽噎一颤一颤，整个人委屈得连耳朵都红透了。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "委屈",
+          "text": "明明进屋前特意记了要锁门的……结果一走神还是忘拧那一下……现在全被你看到这副停不下来的丢人样子了……",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "疑惑",
+          "text": "……可是你的眼睛，好像一点移开的意思都没有呢。平时一直规规矩矩念书的我变成现在这样……原来你这么喜欢看么？",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "暗面",
+          "text": "……不过嘛，既然已经全部看完还站在门口发呆，那这笔偷看的账，我也全记进小本本里喽？",
+          "effects": {
+            "cam": "close"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "放松",
+          "text": "门风吹得肩背有点凉呢……先别声张，现在是打算老实退回门外帮我锁好门，还是走过来抱住我、帮我把这点没消散的热度平息掉？",
+          "effects": {}
+        },
+        {
+          "type": "choice",
+          "options": [
+            "轻轻掩严星月房门，走近跪坐地毯边将颤抖的她拥进怀里",
+            "红着脸轻声道歉，退出走廊替她把门严严实实扣上"
+          ],
+          "effects": {}
+        }
+      ],
+      "branches": {
+        "1": [
+          {
+            "type": "narration",
+            "text": "你深吸一口气，反手把星月房门轻轻合严落锁，缓步走近跪坐到Kimi身前将她揽住。",
+            "effects": {
+              "light": "dim",
+              "cam": "close"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "kimi",
+            "mood": "害羞",
+            "text": "……！你、你怎么真把门反手关上了还走这么近……！下面都湿成这样了，不准低头盯着看太久……",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "暖灯影里她浑身发软地微微仰起泛红脸颊，腿间颤抖却怎么也合不拢，只能红着眼眶咬唇任由你俯下身来贴近。",
+            "effects": {
+              "cam": "intimate"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "kimi",
+            "mood": "暗面",
+            "text": "……唔、呼……既然被你亲眼撞破还不肯走，接下来可不许中途甩手不管哦。",
+            "effects": {
+              "fx": "lean"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "银白淡蓝卷发散落在星月地毯与你的臂弯之间，少女湿润微颤的呼吸声一点点贴近耳畔。",
+            "effects": {}
+          }
+        ],
+        "2": [
+          {
+            "type": "narration",
+            "text": "你红着脸赶紧移开目光低声道了句抱歉，退回门外轻轻合好星月房门。",
+            "effects": {
+              "cam": "normal"
+            }
+          },
+          {
+            "type": "line",
+            "charId": "kimi",
+            "mood": "害羞",
+            "text": "……门锁、记得从外面帮忙咔哒拉严实一点！过五分钟之前绝对不许再推门进来啦！",
+            "effects": {
+              "fx": "blush"
+            }
+          },
+          {
+            "type": "narration",
+            "text": "门板后面传来一阵手忙脚乱整理衬衫与喘息平复的悉索声，你默默在门外深吸了一口气。",
+            "effects": {}
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_kimi_masturbate_outside",
+      "charId": "kimi",
+      "encounterId": "kimi_masturbate",
+      "costume": "裸体",
+      "userInside": "outside",
+      "steps": [
+        {
+          "type": "narration",
+          "text": "Kimi卧室星月地毯铺着清冷夜灯微光，Kimi跪坐在松软地板上，宽大白衬衫斜敞着滑落双肩。",
+          "effects": {
+            "light": "dim"
+          }
+        },
+        {
+          "type": "narration",
+          "text": "她指尖颤抖地咬在唇边极力咽住喘息，另一只手缩在衬衫下摆深处轻揉，泪光在淡紫眼眸里打转。",
+          "effects": {}
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "害羞",
+          "text": "……唔、呼……怎么一想起他就会变成这副停不下来的样子……太丢人了……",
+          "effects": {
+            "fx": "blush"
+          }
+        },
+        {
+          "type": "line",
+          "charId": "kimi",
+          "mood": "平静",
+          "text": "幸好……门锁刚才好像有确认拧紧……吧？先把气息平复下来再收拾吧……",
+          "effects": {}
+        }
+      ]
+    }
+  ]
+}

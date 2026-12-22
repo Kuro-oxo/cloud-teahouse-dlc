@@ -500,6 +500,38 @@
     {
       "path": "sprites/半身立绘/kimi/裸体/暗面.webp",
       "size": 203704
+    },
+    {
+      "path": "sprites/encounters/ds/肥鱼自慰.webp",
+      "source": "nsfw/ds/自慰.png",
+      "format": "webp",
+      "size": 109382,
+      "w": 700,
+      "h": 1024
+    },
+    {
+      "path": "sprites/encounters/claude/克自慰.webp",
+      "source": "nsfw/claude/自慰.png",
+      "format": "webp",
+      "size": 152028,
+      "w": 700,
+      "h": 1024
+    },
+    {
+      "path": "sprites/encounters/glm/智谱自慰.webp",
+      "source": "nsfw/glm/自慰.png",
+      "format": "webp",
+      "size": 135170,
+      "w": 700,
+      "h": 1024
+    },
+    {
+      "path": "sprites/encounters/kimi/kimi自慰.webp",
+      "source": "nsfw/kimi/自慰.png",
+      "format": "webp",
+      "size": 145338,
+      "w": 700,
+      "h": 1024
     }
   ]
 }
