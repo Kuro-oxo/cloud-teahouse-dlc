@@ -532,6 +532,54 @@
       "size": 145338,
       "w": 700,
       "h": 1024
+    },
+    {
+      "path": "sprites/drops/panty_ds.webp",
+      "source": "彩蛋物品/panty_ds.png",
+      "format": "webp",
+      "size": 111342,
+      "w": 720,
+      "h": 644
+    },
+    {
+      "path": "sprites/drops/panty_gm.webp",
+      "source": "彩蛋物品/panty_gm.png",
+      "format": "webp",
+      "size": 102408,
+      "w": 710,
+      "h": 720
+    },
+    {
+      "path": "sprites/drops/panty_gpt.webp",
+      "source": "彩蛋物品/panty_gpt.png",
+      "format": "webp",
+      "size": 135236,
+      "w": 720,
+      "h": 692
+    },
+    {
+      "path": "sprites/drops/panty_cl.webp",
+      "source": "彩蛋物品/panty_cl.png",
+      "format": "webp",
+      "size": 114142,
+      "w": 720,
+      "h": 631
+    },
+    {
+      "path": "sprites/drops/panty_glm.webp",
+      "source": "彩蛋物品/panty_glm.png",
+      "format": "webp",
+      "size": 180708,
+      "w": 717,
+      "h": 720
+    },
+    {
+      "path": "sprites/drops/panty_km.webp",
+      "source": "彩蛋物品/panty_km.png",
+      "format": "webp",
+      "size": 111394,
+      "w": 720,
+      "h": 480
     }
   ]
 }
